@@ -11,7 +11,7 @@ This project demonstrates a modern, web-based UI system for DSP modules inspired
 - Modular and scalable architecture  
 
 ## Live Demo
-https://YOUR_USERNAME.github.io/faust-web-ui-prototype/
+https://Monasri29-hub.github.io/faust-web-ui-prototype/
 
 ## How to Run
 python -m http.server 8000
