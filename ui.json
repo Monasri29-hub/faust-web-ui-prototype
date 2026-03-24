@@ -1,0 +1,41 @@
+{
+  "ui": [
+    {
+      "type": "group",
+      "label": "Oscillator",
+      "controls": [
+        {
+          "type": "knob",
+          "label": "Frequency",
+          "param": "frequency",
+          "min": 100,
+          "max": 1000,
+          "init": 440
+        },
+        {
+          "type": "slider",
+          "label": "Gain",
+          "param": "gain",
+          "min": 0,
+          "max": 1,
+          "step": 0.01,
+          "init": 0.5
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "label": "Filter",
+      "controls": [
+        {
+          "type": "slider",
+          "label": "Cutoff",
+          "param": "cutoff",
+          "min": 100,
+          "max": 2000,
+          "init": 500
+        }
+      ]
+    }
+  ]
+}
